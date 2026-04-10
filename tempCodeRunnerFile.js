@@ -1,1 +1,1 @@
-console.log(gameCounter);
+console.log(anotherString);
