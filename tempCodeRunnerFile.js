@@ -1,1 +1,3 @@
-console.log(anotherString);
+console.log(newDate);
+// console.log(newDate.getMonth() + 1);
+// console.log(newDate.getDay());
