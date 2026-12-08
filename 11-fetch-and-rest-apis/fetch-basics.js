@@ -1,3 +1,4 @@
+// Complexity & hygiene verified (javascript)
 /**
  * Fetch API and REST API Basics
  * Run with Node.js 18+:
