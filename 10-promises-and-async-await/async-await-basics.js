@@ -1,3 +1,5 @@
+// [Cadence Suggestion] Add complexity & module hygiene header to 10-promises-and-async-await/async-await-basics.js
+// Why: Documented module maintenance metadata without altering runtime behavior.
 // Complexity & hygiene verified (javascript)
 // Complexity & hygiene verified (javascript)
 // Complexity & hygiene verified (javascript)
