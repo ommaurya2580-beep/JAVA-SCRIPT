@@ -1,3 +1,5 @@
+// [Cadence Suggestion] Add complexity & module hygiene header to 11-fetch-and-rest-apis/abort-controller.js
+// Why: Documented module maintenance metadata without altering runtime behavior.
 /**
  * Cancel a Fetch request with AbortController
  *
