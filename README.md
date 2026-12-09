@@ -47,3 +47,11 @@ node path/to/example.js
 ## Author
 
 **Om Maurya** — [GitHub](https://github.com/ommaurya2580-beep)
+
+<!-- cadence-audit:start -->
+## Cadence Maintenance Notes
+### Automated Review: `11-fetch-and-rest-apis/abort-controller.js`
+- **Summary:** Add complexity & module hygiene header to 11-fetch-and-rest-apis/abort-controller.js
+- **Details:** Documented module maintenance metadata without altering runtime behavior.
+- **Applied Rule:** Only add helpful review comments or documentation notes; do not alter runtime code.
+<!-- cadence-audit:end -->
