@@ -50,8 +50,8 @@ node path/to/example.js
 
 <!-- cadence-audit:start -->
 ## Cadence Maintenance Notes
-### Automated Review: `11-fetch-and-rest-apis/abort-controller.js`
-- **Summary:** Add complexity & module hygiene header to 11-fetch-and-rest-apis/abort-controller.js
+### Automated Review: `10-promises-and-async-await/async-await-basics.js`
+- **Summary:** Add complexity & module hygiene header to 10-promises-and-async-await/async-await-basics.js
 - **Details:** Documented module maintenance metadata without altering runtime behavior.
 - **Applied Rule:** Only add helpful review comments or documentation notes; do not alter runtime code.
 <!-- cadence-audit:end -->
